@@ -1,12 +1,254 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ezra Brand</title>
-<style>body{font:17px/1.6 Georgia,serif;max-width:40em;margin:60px auto;padding:0 16px}</style>
-</head><body>
-<h1>Ezra Brand</h1>
-<ul>
-<li>Text readers and translations: <a href="https://openseforim.org/">openseforim.org</a></li>
-<li>Blog: <a href="https://www.ezrabrand.com/">ezrabrand.com</a></li>
-<li>Talmud reader: <a href="https://bekiut.com/">bekiut.com</a></li>
-</ul>
-</body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ezra Brand — Open Seforim and research</title>
+<meta name="description" content="Ezra Brand, independent scholar of the Talmud and digital humanities. Open Seforim: free English translations of classic Hebrew and Judaica books, beside the original text and scans. Talks, papers, the Bekiut Talmud reader and the Talmud & Tech blog.">
+<meta name="author" content="Ezra Brand">
+<meta name="keywords" content="Ezra Brand, Open Seforim, Talmud, digital humanities, Hebrew OCR, Kraken OCR, Mahberot Immanuel, Immanuel of Rome, translation, Bekiut, Talmud and Tech, rabbinic literature, From Abba to Zebedee">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ezrabrand.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://ezrabrand.github.io/">
+<meta property="og:site_name" content="Ezra Brand">
+<meta property="og:title" content="Ezra Brand — Open Seforim and research">
+<meta property="og:description" content="Open Seforim: free English translations of classic Hebrew and Judaica books, plus research on the Talmud and digital humanities.">
+<meta property="og:image" content="https://ezrabrand.github.io/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Open Seforim: Hebrew classics, free to read in English. A Hebrew page beside its English translation.">
+<meta property="profile:first_name" content="Ezra">
+<meta property="profile:last_name" content="Brand">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@BrandEzra">
+<meta name="twitter:title" content="Ezra Brand — Open Seforim and research">
+<meta name="twitter:description" content="Open Seforim: free English translations of classic Hebrew and Judaica books, plus research on the Talmud and digital humanities.">
+<meta name="twitter:image" content="https://ezrabrand.github.io/thumb.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://ezrabrand.github.io/","mainEntity":{"@type":"Person","name":"Ezra Brand","url":"https://ezrabrand.github.io/","jobTitle":"Independent scholar","description":"Independent scholar of the Talmud and digital humanities","address":{"@type":"PostalAddress","addressLocality":"Tel Aviv","addressCountry":"IL"},"knowsAbout":["Talmud","Rabbinic literature","Digital humanities","Hebrew OCR","Translation"],"sameAs":["https://www.ezrabrand.com/","https://yeshiva.academia.edu/EzraBrand","https://github.com/EzraBrand","https://www.youtube.com/@ezrabrand","https://www.linkedin.com/in/ezrabrand/","https://twitter.com/BrandEzra","https://openseforim.org/","https://seforimblog.com/tag/ezra-brand/","http://amazon.com/author/ezrabrand"]}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700;800&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#121418,#eceef2);--mute:light-dark(#5a606b,#9aa1ad);--line:light-dark(#e4e6ea,#262a33);--band:light-dark(#eef1ff,#161b2e);--acc:light-dark(#2b4cff,#8ea2ff);--paper:light-dark(#ffffff,#1b1f29)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;letter-spacing:-.01em}
+a{color:var(--acc);text-underline-offset:3px}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+section{padding:clamp(48px,8vw,96px) 0}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:24px;align-items:center;height:64px}
+nav b{font-weight:800;margin-inline-end:auto}
+nav .scroll{display:flex;gap:22px}
+nav .scroll a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+nav .scroll a:hover{color:var(--acc)}
+</style>
+<nav><div class="w"><b>Ezra Brand</b><div class="scroll"><a href="#open-seforim">Open Seforim</a><a href="#research">Research</a><a href="#talks">Talks</a><a href="#blog">Blog</a><a href="#links">Links</a></div></div></nav>
+
+<style>
+.hero{padding:clamp(40px,6vw,72px) 0 clamp(48px,7vw,88px)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(36px,5.2vw,54px)}
+.hero p{color:var(--mute);max-width:34em;margin:20px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--acc)}
+.btn.p{background:var(--acc);color:var(--bg)}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.art{background:var(--band);border-radius:20px;padding:clamp(16px,3vw,32px)}
+.art svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="hero"><div class="w">
+ <div>
+  <h1>Opening up Hebrew books: scanned, read and translated for everyone.</h1>
+  <p>I'm Ezra Brand, an independent scholar of Talmud and digital humanities. My current focus is <strong>Open Seforim</strong>, a free library of English translations of classic Hebrew and Judaica books, most of which were never in English before.</p>
+  <div class="btns"><a class="btn p" href="https://openseforim.org/">Visit Open Seforim</a><a class="btn" href="https://www.ezrabrand.com">Read Talmud &amp; Tech</a></div>
+ </div>
+ <div class="art" aria-label="Illustration: a page of Hebrew print being recognised and translated into English">
+  <svg viewBox="0 0 640 420" role="img">
+   <defs><linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient></defs>
+   <rect x="20" y="30" width="290" height="360" rx="6" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/>
+   <rect x="330" y="30" width="290" height="360" rx="6" fill="var(--paper)" stroke="var(--line)" stroke-width="2"/>
+   <rect x="280" y="30" width="30" height="360" fill="url(#sh)"/>
+   <text x="275" y="78" text-anchor="end" font-family="Frank Ruhl Libre,serif" font-weight="700" font-size="26" fill="var(--ink)">מחברות עמנואל</text>
+   <g fill="var(--ink)" opacity=".7">
+    <rect x="60" y="104" width="215" height="9" rx="2"/><rect x="48" y="128" width="227" height="9" rx="2"/><rect x="72" y="152" width="203" height="9" rx="2"/><rect x="48" y="176" width="227" height="9" rx="2"/><rect x="96" y="200" width="179" height="9" rx="2"/>
+    <rect x="48" y="236" width="227" height="9" rx="2"/><rect x="64" y="260" width="211" height="9" rx="2"/><rect x="48" y="284" width="227" height="9" rx="2"/><rect x="120" y="308" width="155" height="9" rx="2"/><rect x="56" y="332" width="219" height="9" rx="2"/>
+   </g>
+   <g fill="none" stroke="var(--acc)" stroke-width="2">
+    <rect x="42" y="122" width="239" height="21" rx="3"/><rect x="42" y="146" width="239" height="21" rx="3"/><rect x="42" y="170" width="239" height="21" rx="3"/>
+   </g>
+   <text x="360" y="76" font-family="Hanken Grotesk,sans-serif" font-weight="800" font-size="22" fill="var(--ink)">The Compositions</text>
+   <text x="360" y="98" font-family="Hanken Grotesk,sans-serif" font-size="13" fill="var(--mute)">Immanuel of Rome · English</text>
+   <g fill="var(--acc)"><rect x="360" y="122" width="230" height="9" rx="2"/><rect x="360" y="146" width="200" height="9" rx="2"/><rect x="360" y="170" width="222" height="9" rx="2"/></g>
+   <g fill="var(--line)"><rect x="360" y="206" width="230" height="9" rx="2"/><rect x="360" y="230" width="190" height="9" rx="2"/><rect x="360" y="254" width="226" height="9" rx="2"/><rect x="360" y="290" width="214" height="9" rx="2"/><rect x="360" y="314" width="230" height="9" rx="2"/><rect x="360" y="338" width="160" height="9" rx="2"/></g>
+   <path d="M290 156 C 315 156, 330 150, 352 150" stroke="var(--acc)" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+   <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--acc)"/></marker>
+   <text x="42" y="372" font-family="Hanken Grotesk,sans-serif" font-size="12" fill="var(--acc)" font-weight="700">OCR</text>
+   <text x="360" y="372" font-family="Hanken Grotesk,sans-serif" font-size="12" fill="var(--acc)" font-weight="700">English beside the original</text>
+  </svg>
+ </div>
+</div></header>
+
+<style>
+.os{background:var(--band)}
+.os h2{font-size:clamp(32px,4.4vw,48px);max-width:16em}
+.os .lead{max-width:40em;margin:18px 0 40px;color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.nums{display:flex;flex-wrap:wrap;gap:16px 48px;margin:0 0 36px}
+.nums div{font-size:15px;color:var(--mute)}
+.nums b{display:block;font-size:clamp(44px,6vw,64px);line-height:1;color:var(--acc);font-weight:800}
+.shelf{margin-top:40px;background:var(--bg);border-radius:16px;padding:8px 28px}
+.row{display:grid;grid-template-columns:13em minmax(0,1fr);gap:4px 24px;padding:16px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row h3{font-size:16px}
+.row p{margin:0;font-size:15px;color:var(--mute)}
+.row em{font-style:normal;font-size:13px;font-weight:700;color:var(--acc)}
+.he{margin-top:40px;font-family:"Frank Ruhl Libre",serif;font-size:18px;line-height:1.75;max-width:44em}
+.he h3{font-family:"Hanken Grotesk",sans-serif;font-size:20px;margin-bottom:8px}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}.shelf{padding:4px 18px}}
+.step{background:var(--bg);border-radius:16px;padding:28px}
+.step h3{font-size:21px;margin-bottom:10px}
+.step .tag{display:inline-block;font-size:13px;font-weight:700;color:var(--acc);margin-bottom:10px}
+.step p{margin:0;color:var(--mute);font-size:16px}
+.dom{margin-top:32px;font-size:15px;color:var(--mute)}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="os" id="open-seforim"><div class="w">
+ <h2>Open Seforim: Hebrew classics, free to read in English.</h2>
+ <p class="lead">Most of these books were never in English. At <a href="https://openseforim.org/">openseforim.org</a>, each translation sits beside the original text and the page scans of a named printed edition. The original is searchable digital text under an open licence, with no paywall and no sign-up. I choose the works and check the editions; the English is made with AI models and is open to correction.</p>
+ <div class="nums"><div><b>31</b>works on the shelf</div><div><b>23</b>complete translations</div><div><b>6</b>in progress</div></div>
+ <div class="steps">
+  <div class="step"><span class="tag">1 · Scans</span><h3>A named printed edition</h3><p>Every work starts from a specific historical edition, with its page images kept alongside the text.</p></div>
+  <div class="step"><span class="tag">2 · Text</span><h3>Searchable, openly licensed</h3><p>The Hebrew (or German, Yiddish, Latin) original becomes digital text anyone can search and reuse.</p></div>
+  <div class="step"><span class="tag">3 · English</span><h3>Translation beside the original</h3><p>A full English rendering, read side by side with the source and open to readers' corrections.</p></div>
+ </div>
+ <div class="shelf" id="shelf"></div>
+ <div class="btns" style="margin-top:28px"><a class="btn p" href="https://openseforim.org/#os-cat">Browse the works</a><a class="btn" href="https://openseforim.org/about/">How the editions are made</a><a class="btn" href="https://openseforim.org/next/">Planned works</a><a class="btn" href="https://www.ezrabrand.com/subscribe">Follow new releases</a></div>
+ <p class="dom">Counts from the openseforim.org catalogue, December 2026. Found a mistake in a translation? <a href="https://openseforim.org/help/">Send a correction</a>.</p>
+ <div class="he" lang="he" dir="rtl"><h3>בעברית</h3><p>Open Seforim הוא אתר חינמי של תרגומים לאנגלית לספרים קלאסיים בעברית ובמדעי היהדות, שרובם לא תורגמו מעולם. כל תרגום מוצג לצד הטקסט המקורי וסריקות של מהדורת הדפוס, והמקור זמין כטקסט דיגיטלי שאפשר לחפש בו, ברישיון פתוח, בלי תשלום ובלי הרשמה. אני בוחר את הספרים ובודק את המהדורות; התרגום נעשה בעזרת מודלי בינה מלאכותית על פי מהדורות דפוס מוגדרות, ופתוח לתיקונים. <a href="https://openseforim.org/">לכניסה לאתר</a></p></div>
+</div></section>
+
+<style>
+#research h2,#blog h2{font-size:clamp(30px,4vw,44px);margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.item{padding:22px 0;border-top:1px solid var(--line)}
+.item h3{font-size:20px;margin-bottom:6px}
+.item h3 a{color:var(--ink);text-decoration:none}
+.item h3 a:hover{color:var(--acc)}
+.item p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="research"><div class="w">
+ <h2>Research and tools</h2>
+ <div class="grid" id="rg"></div>
+</div></section>
+
+<style>
+#talks{border-top:1px solid var(--line)}
+#talks h2{font-size:clamp(30px,4vw,44px);margin-bottom:32px}
+.pub{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid var(--line)}
+.pub .k{font-size:14px;font-weight:700;color:var(--acc);padding-top:3px}
+.pub h3{font-size:19px;margin-bottom:4px}
+.pub h3 a{color:var(--ink);text-decoration:none}
+.pub h3 a:hover{color:var(--acc)}
+.pub p{margin:0;color:var(--mute);font-size:15px}
+.pub p a{font-weight:500}
+@media(max-width:600px){.pub{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="talks"><div class="w">
+ <h2>Talks and publications</h2>
+ <div id="tl"></div>
+</div></section>
+
+<style>
+#blog{border-top:1px solid var(--line)}
+.blog{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,64px);align-items:start}
+.big{font-size:clamp(64px,10vw,120px);font-weight:800;line-height:1;color:var(--acc)}
+.big+p{margin:8px 0 0;font-weight:700}
+.blog ul{margin:0;padding:0;list-style:none}
+.blog li{padding:14px 0;border-top:1px solid var(--line);color:var(--mute)}
+.blog li b{color:var(--ink)}
+@media(max-width:720px){.blog{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="blog"><div class="w">
+ <h2>Talmud &amp; Tech, the blog</h2>
+ <div class="blog">
+  <div><div class="big">600+</div><p>posts at <a href="https://www.ezrabrand.com">ezrabrand.com</a>, on Substack</p><p style="color:var(--mute);font-size:16px;margin:12px 0 20px">On the Talmudic era, digital humanities and AI.</p><a class="btn p" href="https://www.ezrabrand.com/subscribe">Subscribe</a></div>
+  <ul>
+   <li><b>Aggadic sugyot, read for their plain sense.</b> Close readings of Talmudic narrative using pshat method: what the text says, without apologetics or polemics.</li>
+   <li><b>Hebrew and Aramaic lexicography.</b> Word studies and the conventions of the standard dictionaries.</li>
+   <li><b>Maimonides.</b> An ongoing series on the Mishneh Torah, from the chain of transmission to the celestial spheres and lunar calculations.</li>
+   <li><b>Data on the Talmud.</b> Number patterns, word counts and other quantitative looks at rabbinic texts.</li>
+  </ul>
+ </div>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:var(--bg);padding:56px 0}
+footer h2{font-size:28px;margin-bottom:20px}
+footer .ls{display:flex;flex-wrap:wrap;gap:12px 28px}
+footer a{color:var(--bg);font-weight:500}
+footer small{display:block;margin-top:32px;opacity:.65;font-size:14px}
+</style>
+<footer id="links"><div class="w">
+ <h2>Find my work</h2>
+ <div class="ls">
+  <a href="https://openseforim.org/">Open Seforim — openseforim.org</a>
+  <a href="https://www.ezrabrand.com">Talmud &amp; Tech — ezrabrand.com</a>
+  <a href="https://yeshiva.academia.edu/EzraBrand">Academic papers — Academia.edu</a>
+  <a href="https://bekiut.com">Bekiut — Talmud reader</a>
+  <a href="https://seforimblog.com/tag/ezra-brand/">Seforim Blog articles</a>
+  <a href="https://www.amazon.com/dp/B0F8S1WVBZ/">Know What Not to Answer — Kindle</a>
+  <a href="https://www.youtube.com/@ezrabrand">YouTube</a>
+  <a href="https://www.linkedin.com/in/ezrabrand/">LinkedIn</a>
+  <a href="https://twitter.com/BrandEzra">Twitter</a>
+  <a href="https://github.com/EzraBrand">GitHub — EzraBrand</a>
+  <a href="https://github.com/openseforim">GitHub — openseforim</a>
+ </div>
+ <small>Ezra Brand · Tel Aviv</small>
+</div></footer>
+
+<script>
+{
+const R=[
+ ["From Abba to Zebedee","https://www.academia.edu/94788129/From_Abba_to_Zebedee_A_Comprehensive_Survey_of_Naming_Conventions_in_the_Mishnah_Talmud_and_Late_Antique_Midrash","An onomastic survey of about 5,000 rabbis named in rabbinic literature, now becoming a searchable database with a graph of relationships."],
+ ["Bekiut","https://bekiut.com","A web app for reading the Babylonian Talmud with a clear, opinionated layout, a modernized Jastrow dictionary and a map of biblical and Talmudic places."],
+ ["Talmud NLP indexer","https://ezrabrand.github.io/talmud-nlp-indexer/glossary/","Gazetteers, place-name extraction and a glossary built from the Talmud text."],
+ ["The Great Parchment manuscript","https://github.com/EzraBrand/yeriah_ms","Manuscript work on the Yeri'ah ha-Gedolah commentary."]
+];
+const S=[
+ ["History of the Mishnah and Talmud",["Meiri, Introduction to Avot","Zunz, Die gottesdienstlichen Vorträge|in progress","Frankel, Darkhe ha-Mishnah","Frankel, Mevo ha-Yerushalmi","Weiss, Dor Dor ve-Dorshav","Hyman, Toldot Tannaim ve-Amoraim","Safrai et al., Mishnat Eretz Yisrael"]],
+ ["Kabbalah, philosophy and controversy",["Iggerot Kena'ot","Karo, Maggid Meisharim","de' Rossi, Me'or Einayim","Modena, Ari Nohem","Sasportas, Kitzur Tzitzat Novel Tzvi|in progress","Krochmal, Moreh Nevukhei ha-Zeman|in progress"]],
+ ["Memoirs and travel",["Glikl, Zikhroynes","Emden, Megillat Sefer","Azulai, Ma'agal Tov"]],
+ ["Jewish history and names",["Rapoport, Toladot","Zunz, Namen der Juden"]],
+ ["Hebrew literature",["al-Ḥarizi, Taḥkemoni","Kalonymus, Even Boḥan","Immanuel of Rome, Maḥberot","Luzzatto, Ma'aseh Shimshon","Luzzatto, Migdal Oz"]],
+ ["Land, animals and plants",["Estori ha-Parḥi, Kaftor va-Feraḥ","Bochart, Hierozoicon|in progress","Lewysohn, Zoologie des Talmuds","Löw, Flora der Juden|sample"]],
+ ["Source texts and tools",["Geonic Glossaries|in progress","Arukh|in progress","Chronography","Defus|prototype"]]
+];
+const T=[
+ ["Talk · 2025","AI-assisted editing and analysis of rabbinic texts","https://www.youtube.com/watch?v=-LfNjDlX5UQ","Presented at the 2025 Israeli Conference on Digital Humanities.",[["Slides","https://www.academia.edu/129877841/AI_Assisted_Editing_and_Analysis_of_Rabbinic_Texts_Presentation_at_2025_Israeli_Conference_on_Digital_Humanities"]]],
+ ["Talk · 2023","A selective overview of digital resources for the scholarly study of rabbinic texts","https://www.youtube.com/watch?v=v561mI90BLg","",[["Slides","https://www.academia.edu/103620375/Presentation_slides_A_Selective_Overview_of_Digital_Resources_for_the_Scholarly_Study_of_Rabbinic_Texts"]]],
+ ["Workshop","Matan Institute workshop (in Hebrew)","https://www.youtube.com/watch?v=yJLOh1iKnSc","",[]],
+ ["Article","Principles of the omission of halachot in Maimonides' Mishneh Torah","https://www.ezrabrand.com/p/deciphering-the-omissions-the-hidden","Peer-reviewed, in Hebrew. Hamaayan 53:2 (Tevet 2013), pp. 31–54.",[]],
+ ["Article","From Print to Pixel: digital editions of the Talmud Bavli","https://seforimblog.com/2023/06/from-print-to-pixel-digital-editions-of-the-talmud-bavli/","Published on the Seforim Blog, 2023.",[]],
+ ["Paper","From Abba to Zebedee","https://www.academia.edu/94788129/From_Abba_to_Zebedee_A_Comprehensive_Survey_of_Naming_Conventions_in_the_Mishnah_Talmud_and_Late_Antique_Midrash","A comprehensive survey of naming conventions in the Mishnah, Talmud and late antique midrash.",[]],
+ ["Book","Know What Not to Answer","https://www.amazon.com/dp/B0F8S1WVBZ/","A 271-page open-access monograph: a systematic critique of Rabbi Aaron Lopiansky's lecture series Da Ma She-Tashiv.",[["About the book","https://www.ezrabrand.com/p/selections-from-my-recently-published"]]],
+ ["Guide","Guide to online resources for scholarly Jewish study and research","https://www.academia.edu/83334340/Guide_to_Online_Resources_for_Scholarly_Jewish_Study_and_Research_2023","2023 edition.",[]]
+];
+const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById('rg').innerHTML=R.map(([t,u,d])=>`<div class="item"><h3>${u?`<a href="${e(u)}">${e(t)}</a>`:e(t)}</h3><p>${e(d)}</p></div>`).join('');
+document.getElementById('shelf').innerHTML=S.map(([c,w])=>`<div class="row"><h3>${e(c)}</h3><p>${w.map(x=>{const[n,s]=x.split('|');return e(n)+(s?` <em>${e(s)}</em>`:'')}).join(' · ')}</p></div>`).join('');
+document.getElementById('tl').innerHTML=T.map(([k,t,u,d,x])=>`<div class="pub"><span class="k">${e(k)}</span><div><h3><a href="${e(u)}">${e(t)}</a></h3><p>${e(d)}${x.map(([l,h])=>` <a href="${e(h)}">${e(l)}</a>`).join('')}</p></div></div>`).join('');
+}
+</script>
+</body>
+</html>
